@@ -9,6 +9,15 @@ HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (w
 ``<title>顯示在瀏覽器的標題列或頁面的選項卡中</title>``  
 ``<body>定義文檔的正文，且是所有可見內容（如標題、段落、圖像、超連結、表格、清單等）的容器。</body>``  
 
+## 提供給搜尋引擎透過crawlers-spiders爬行蜘蛛索引你的網站
+```
+<meta name="description" content="放上網站或服務的一些描述"/>
+<meta name="keywords" content="可放入一些關鍵字"/>
+<meta name="author" content="放上出版者的資訊"/>
+<meta name="generator" content="編輯器名稱"/>
+<meta name="copyright" content="版權歸屬"/>
+<meta name="distribution" content="發佈所在地區"/>
+```
 
 ### 字型
 h1~h6 字體由大到小，p 為段落
@@ -23,8 +32,6 @@ h1~h6 字體由大到小，p 為段落
 換行 <br/>
 加一條水平線 <hr/>
 ```
-
-
 
 ### 圖片
 ```
@@ -89,14 +96,18 @@ h1~h6 字體由大到小，p 為段落
 <img src="圖片" alt="請見圖片部分解釋">
 </a>
 ```
-允許他人發送電子郵件
+允許他人發送電子郵件  
 ``<a href="mailto:信箱">Send email</a>``
-按鈕連結
+
+按鈕連結  
 ``<button onclick="網址='default.asp'">按鈕上的字</button>``
-標題連結
+
+標題連結  
 ``<a href="網址" title="屬標移至標籤上時標籤上時會在旁篇出現較小的字">標籤名稱</a>``
 
 ### 表格
+``<tr>代表行</tr>``  
+``<td>代表數據</td>``
 ```
 <table>
   <tr>
@@ -110,8 +121,6 @@ h1~h6 字體由大到小，p 為段落
     <td>位置3-2</td>
 </table>
 ```
-``<tr>代表行</tr>``
-``<td>代表數據</td>``
 
 ### 清單
 ```
@@ -130,20 +139,67 @@ h1~h6 字體由大到小，p 為段落
 ```
 
 ### 表單
+``<form>表單</form>``
+```
+<input type="text">單行文字輸入欄位  
+<input type="radio">單選按鈕  
+<input type="checkbox">複選按鈕  
+<input type="submit">提交按鈕  
+<input type="button">可按下的按鈕
+```
+``<select>選項清單</select>``  
+`` <option value="選項">選項名稱</option>``  
+``<option value="選項" selected>預選取選項</option>>``
+
+```
+<label for="question">問題</label>
+<select id="question" name="question" size="可見值的數量" multiple允許選擇多個值>
+  <option value="選項一">選項一</option>
+  <option value="選項二">選項二</option>
+  <option value="選項三">選項三</option>
+  <option value="選項四">選項四</option>
+</select>
+```  
+
+``<textarea>多行輸入欄位</textarea>``
+```
+<textarea name="message" rows="行數" cols="列的自數">
+一段文章
+</textarea>
+```
+
+``<button>可按按鈕</button>``
+```<button type="button" onclick="想執行的事">按鈕上的字</button>```
+
+``<fieldset>對表單中的數據進行分組</fieldset>``
+```
+<fieldset>
+    <legend>標題</legend>
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="John"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Doe"><br><br>
+    <input type="submit" value="Submit">
+</fieldset>
+```
+
+# CSS
+
+### style
+> * style="background-color:背景顏色;
+> * style="color:文字顏色;
+> * style="font-family:字的樣式;
+> * style="font-size:文字大小;
+> * text-align:對齊方式;
+
+### 長度/字體單位
+> * px : 絕對單位 固定像素 pixel
+> * em : 相對單位 只跟根元素相乘 自己x祖先(或預設)
+> * rem: 相對單位
+
+### 色彩示意方式
+> 1. color:#feefc7; [色碼表](https://www.rapidtables.com/web/color/html-color-codes.html)
+> 1. color:rgb(123,456,789); 用數字來表示紅色藍色以及綠色的混合
+> 1. color:pink; 用色彩的名稱來指定顏色
 
 
-
-
-
-
-
-
-
-#CSS
-
-### CSS(style)
-style="background-color:背景顏色;
-style="color:文字顏色;
-style="font-family:字的樣式;
-style="font-size:文字大小;
-text-align:對齊方式;
