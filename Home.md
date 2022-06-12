@@ -1,6 +1,6 @@
 # HTML
 
-HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (web pages) 的基本語言，通常 HTML 會和 CSS 及 [JavaScript](https://www.fooish.com/javascript/) 一起使用來開發網頁應用程式。
+HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (web pages) 的基本語言，通常 HTML 會和 CSS 及 JavaScript 一起使用來開發網頁應用程式。
 
 ### 基本架構
 ``<!DOCTYPE html>定義此文件是 HTML5 文件``  
@@ -187,6 +187,8 @@ h1~h6 字體由大到小，p 為段落
 
 # CSS
 
+CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們能指定文件中各項 HTML 元件的視覺樣式。CSS 全名是 Cascading Style Sheets，階層樣式表。
+
 ### style
 > * style="background-color: 背景顏色;"
 > * style="color: 文字顏色;"
@@ -247,4 +249,4 @@ h1~h6 字體由大到小，p 為段落
 
 # JavaScript
 
-### 
+JavaScript是一種直譯式、基於原型(prototype based)的物件導向程式語言，但又具有函數式程式設計(Functional programming)的特性。
