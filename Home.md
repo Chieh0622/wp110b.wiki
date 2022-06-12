@@ -187,7 +187,11 @@ h1~h6 字體由大到小，p 為段落
 
 # CSS
 
-CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們能指定文件中各項 HTML 元件的視覺樣式。CSS 全名是 Cascading Style Sheets，階層樣式表。
+CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們能指定文件中各項 HTML 元件的視覺樣式。CSS 全名是 Cascading Style Sheets，階層樣式表
+
+### CSS 程式
+``<link rel="stylesheet" href="``  
+``<style>使用此標籤可以直接在 .html 中撰寫 CSS 程式碼</style>``
 
 ### style
 > * style="background-color: 背景顏色;"
@@ -244,6 +248,12 @@ CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們
 
 ![image](https://miro.medium.com/max/294/1*JcgXHdlQ2u2EZCOo8ULQIg.png)  
 ▲[圖片來源](https://medium.com/change-or-die/css-%E5%85%A5%E9%96%80%E7%AD%86%E8%A8%98-%E4%B8%80-box-model-box-sizing-56ddc49ac89e)
+
+### float Property(浮動):
+> * float: left; 浮動其容器左側
+> * float: right 浮動到容器右側
+> * float: none; 不浮動
+> * float: inherit; 繼承其父元素的浮點值
 
 ***
 
