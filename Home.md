@@ -9,7 +9,7 @@ HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (w
 ``<title>顯示在瀏覽器的標題列或頁面的選項卡中</title>``  
 ``<body>定義文檔的正文，且是所有可見內容（如標題、段落、圖像、超連結、表格、清單等）的容器。</body>``  
 
-## meta 標籤
+### meta 標籤
 ```
 <meta name="description" content="放上網站或服務的一些描述"/>
 <meta name="keywords" content="可放入一些關鍵字"/>
@@ -183,6 +183,8 @@ h1~h6 字體由大到小，p 為段落
 </fieldset>
 ```
 
+***
+
 # CSS
 
 ### style
@@ -219,11 +221,6 @@ h1~h6 字體由大到小，p 為段落
 > * text-decoration: 文本的修飾線外觀;
 > * text-align: 文字對齊; left：向左對齊、right：向右對齊center：置中對齊、justify：使左右對齊本文
 
-### border 邊框語法
-> * border-style: 邊框樣式; none(無邊框)、dotted(點線)、dashed(虛線)、solid(實線)...
-> * border-width: 邊框寬度;
-> * border-color: 邊框顏色;
-
 ### padding 內距語法
 > * padding: auto; 讓瀏覽器自行設定
 > * padding-top：上方的內距
@@ -231,6 +228,23 @@ h1~h6 字體由大到小，p 為段落
 > * padding-right：右方的內距
 > * padding-left：左方的內距
 
-### !
+### border 邊框語法
+> * border-style: 邊框樣式; none(無邊框)、dotted(點線)、dashed(虛線)、solid(實線)...
+> * border-width: 邊框寬度;
+> * border-color: 邊框顏色;
 
-[padding and margin](https://www.freecodecamp.org/news/content/images/2021/08/Screen-Shot-2021-08-03-at-1.38.36-AM.png)
+### margin 外距語法
+> * margin: auto; 讓瀏覽器自行設定
+> * margin-top：上方的外距
+> * margin-bottom：下方的外距
+> * margin-right：右方的外距
+> * margin-left：左方的外距
+
+![image](https://miro.medium.com/max/294/1*JcgXHdlQ2u2EZCOo8ULQIg.png)  
+▲[圖片來源](https://medium.com/change-or-die/css-%E5%85%A5%E9%96%80%E7%AD%86%E8%A8%98-%E4%B8%80-box-model-box-sizing-56ddc49ac89e)
+
+***
+
+# JavaScript
+
+### 
