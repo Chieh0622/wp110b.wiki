@@ -189,9 +189,9 @@ h1~h6 字體由大到小，p 為段落
 
 CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們能指定文件中各項 HTML 元件的視覺樣式。CSS 全名是 Cascading Style Sheets，階層樣式表
 
-### CSS 程式
-``<link rel="stylesheet" href="``  
-``<style>使用此標籤可以直接在 .html 中撰寫 CSS 程式碼</style>``
+### CSS 程式撰寫
+``<link rel="stylesheet" href="檔名.css"``  
+``<style>使用此標籤可以直接在 .html 檔案中撰寫 CSS 程式碼</style>``
 
 ### style
 > * style="background-color: 背景顏色;"
@@ -201,19 +201,19 @@ CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們
 
 ### 長度/字體單位
 > * px : 絕對單位 固定像素 pixel
-> * em : 相對單位 只跟根元素相乘 自己x祖先(或預設)
-> * rem: 相對單位
+> * em : 相對單位 只跟根元素相乘
+> * rem: 相對單位 與該父元素相乘
 
 ### 色彩示意方式
-> * color: #feefc7; [色碼表](https://www.toolskk.com/color)
-> * color: rgb(123,456,789); 用數字來表示紅色藍色以及綠色的混合 [調色盤](https://color.adobe.com/zh/create/color-wheel)
+> * color: #FF3BFF; [色碼表](https://www.toolskk.com/color)
+> * color: rgb(123,456,789); 數字分別代表紅綠藍 [調色盤](https://color.adobe.com/zh/create/color-wheel)
 > * color: pink; 用色彩的名稱來指定顏色
 
 ### background 背景語法
 > * background: 背景設定; 一次性定義各種背景屬性
 > * background-color: 背景顏色;
 > * background-image: 背景圖片;
-> * background-repeat: 背景圖像的重複方式; 預設為repeat(重複)、repeat-x(水平重複)、repeat-y(垂直重複)、no-repeat(不重複)
+> * background-repeat: 背景圖像的重複方式; repeat(重複)、repeat-x(水平重複)、repeat-y(垂直重複)、no-repeat(不重複)
 > * background-attachment: 背景圖片位置是否固定; fixed(固定）、 scroll（捲動）
 > * background-position: 背景圖片設置初始位置; 水平、垂直（座標值）
 
@@ -225,7 +225,7 @@ CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們
 > * line-height: 文字行列高度;
 > * letter-spacing: 字根字之間的距離;
 > * text-decoration: 文本的修飾線外觀;
-> * text-align: 文字對齊; left：向左對齊、right：向右對齊center：置中對齊、justify：使左右對齊本文
+> * text-align: 文字對齊; left(向左對齊)、right(向右對齊)、center(置中對齊)、justify(左右對齊本文)
 
 ### padding 內距語法
 > * padding: auto; 讓瀏覽器自行設定
@@ -260,3 +260,17 @@ CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們
 # JavaScript
 
 JavaScript是一種直譯式、基於原型(prototype based)的物件導向程式語言，但又具有函數式程式設計(Functional programming)的特性。
+
+### JavaScript 程式撰寫
+``<script src=""檔名.js"></script>``  
+``<script>使用此標籤可以直接在 .html 檔案中撰寫 JavaScript 程式碼</script>``
+
+### 變數
+**規則**
+1. 只能是英文、數字、$或_的組合
+1. 開頭不為數字  
+
+``var 字串變數="字串"``  
+``var 數字變數 = 123``  
+``var 布林變數 = true`` true or false
+
