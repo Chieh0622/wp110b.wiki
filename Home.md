@@ -9,7 +9,7 @@ HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (w
 ``<title>顯示在瀏覽器的標題列或頁面的選項卡中</title>``  
 ``<body>定義文檔的正文，且是所有可見內容（如標題、段落、圖像、超連結、表格、清單等）的容器。</body>``  
 
-## 提供給搜尋引擎透過crawlers-spiders爬行蜘蛛索引你的網站
+## meta 標籤
 ```
 <meta name="description" content="放上網站或服務的一些描述"/>
 <meta name="keywords" content="可放入一些關鍵字"/>
@@ -168,8 +168,8 @@ h1~h6 字體由大到小，p 為段落
 </textarea>
 ```
 
-``<button>可按按鈕</button>``
-```<button type="button" onclick="想執行的事">按鈕上的字</button>```
+``<button>可按按鈕</button>``  
+``<button type="button" onclick="想執行的事">按鈕上的字</button>``
 
 ``<fieldset>對表單中的數據進行分組</fieldset>``
 ```
@@ -186,11 +186,10 @@ h1~h6 字體由大到小，p 為段落
 # CSS
 
 ### style
-> * style="background-color:背景顏色;
-> * style="color:文字顏色;
-> * style="font-family:字的樣式;
-> * style="font-size:文字大小;
-> * text-align:對齊方式;
+> * style="background-color: 背景顏色;"
+> * style="color: 文字顏色;"
+> * style="font-family: 字的樣式;"
+> * style="font-size: 文字大小;"
 
 ### 長度/字體單位
 > * px : 絕對單位 固定像素 pixel
@@ -198,8 +197,40 @@ h1~h6 字體由大到小，p 為段落
 > * rem: 相對單位
 
 ### 色彩示意方式
-> 1. color:#feefc7; [色碼表](https://www.rapidtables.com/web/color/html-color-codes.html)
-> 1. color:rgb(123,456,789); 用數字來表示紅色藍色以及綠色的混合
-> 1. color:pink; 用色彩的名稱來指定顏色
+> * color: #feefc7; [色碼表](https://www.toolskk.com/color)
+> * color: rgb(123,456,789); 用數字來表示紅色藍色以及綠色的混合 [調色盤](https://color.adobe.com/zh/create/color-wheel)
+> * color: pink; 用色彩的名稱來指定顏色
 
+### background 背景語法
+> * background: 背景設定; 一次性定義各種背景屬性
+> * background-color: 背景顏色;
+> * background-image: 背景圖片;
+> * background-repeat: 背景圖像的重複方式; 預設為repeat(重複)、repeat-x(水平重複)、repeat-y(垂直重複)、no-repeat(不重複)
+> * background-attachment: 背景圖片位置是否固定; fixed(固定）、 scroll（捲動）
+> * background-position: 背景圖片設置初始位置; 水平、垂直（座標值）
 
+### font text文字語法
+> * font-family: 字體; 
+> * font-size: 字體的大小;
+> * color: 文字顏色;
+> * font-weight: 文字粗細; normal(普通)、bold(粗體)、bolder(超粗體)、lighter(細體)
+> * line-height: 文字行列高度;
+> * letter-spacing: 字根字之間的距離;
+> * text-decoration: 文本的修飾線外觀;
+> * text-align: 文字對齊; left：向左對齊、right：向右對齊center：置中對齊、justify：使左右對齊本文
+
+### border 邊框語法
+> * border-style: 邊框樣式; none(無邊框)、dotted(點線)、dashed(虛線)、solid(實線)...
+> * border-width: 邊框寬度;
+> * border-color: 邊框顏色;
+
+### padding 內距語法
+> * padding: auto; 讓瀏覽器自行設定
+> * padding-top：上方的內距
+> * padding-bottom：下方的內距
+> * padding-right：右方的內距
+> * padding-left：左方的內距
+
+### !
+
+[padding and margin](https://www.freecodecamp.org/news/content/images/2021/08/Screen-Shot-2021-08-03-at-1.38.36-AM.png)
