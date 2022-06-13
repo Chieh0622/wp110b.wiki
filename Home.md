@@ -213,6 +213,7 @@ CSS 是專為定義網頁版面設計（layout）而發明，透過 CSS，我們
 > * background: 背景設定; 一次性定義各種背景屬性
 > * background-color: 背景顏色;
 > * background-image: 背景圖片;
+> * background-size: 背景圖片大小;
 > * background-repeat: 背景圖像的重複方式; repeat(重複)、repeat-x(水平重複)、repeat-y(垂直重複)、no-repeat(不重複)
 > * background-attachment: 背景圖片位置是否固定; fixed(固定）、 scroll（捲動）
 > * background-position: 背景圖片設置初始位置; 水平、垂直（座標值）
