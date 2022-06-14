@@ -11,6 +11,7 @@ HTML (HyperText Markup Language, 超文字標示語言) 是用來編寫網頁 (w
 
 ### meta 標籤
 ```
+<meta charset="指定網頁內容是用什麼編碼">
 <meta name="description" content="放上網站或服務的一些描述"/>
 <meta name="keywords" content="可放入一些關鍵字"/>
 <meta name="author" content="放上出版者的資訊"/>
