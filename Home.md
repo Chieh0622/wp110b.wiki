@@ -99,7 +99,7 @@ h1~h6 字體由大到小，p 為段落
 * **允許他人發送電子郵件  **
 ``<a href="mailto:信箱">Send email</a>``
 
-* **按鈕連結**  
+* **按鈕連結**
 ``<button onclick="網址='default.asp'">按鈕上的字</button>``
 
 * **標題連結**
