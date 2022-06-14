@@ -1,1 +1,1 @@
-此筆記參考 [W3School](https://www.w3schools.com/) 、 [MDN Web](https://developer.mozilla.org/en-US/) ，及部分原創
+此筆記參考 [W3School](https://www.w3schools.com/) 、 [MDN Web](https://developer.mozilla.org/en-US/) 、 [陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)，及部分原創
