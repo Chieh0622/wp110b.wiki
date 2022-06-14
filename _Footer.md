@@ -1,1 +1,1 @@
-此筆記參考 https://www.w3schools.com/ 、 https://developer.mozilla.org/en-US/ ，及部分原創
+此筆記參考 [W3School](https://www.w3schools.com/) 、 [MDN Web](https://developer.mozilla.org/en-US/) ，及部分原創
